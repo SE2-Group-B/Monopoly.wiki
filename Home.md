@@ -9,7 +9,7 @@ Welcome to our software engineering project - **Monopoly App**.
 
 
 ## User Stories
-### Als User möchte ich ...
+Als User möchte ich ...
 * die App starten können (ohne Absturz)
 * gewinnen können
 * Würfel können
