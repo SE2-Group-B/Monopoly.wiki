@@ -7,6 +7,7 @@ Welcome to our software engineering project - **Monopoly App**.
 * Doku: 1) Alen 2) Chris
 * Management: 1) Vivi 2) Andy
 
+
 ## User Stories
 ### Als User möchte ich ...
 * die App starten können (ohne Absturz)
