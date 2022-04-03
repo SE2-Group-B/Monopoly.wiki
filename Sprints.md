@@ -7,4 +7,4 @@
 * Sensoren ansteuern (**Marko**) 
 * Client Klasse anlegen > Spieler Verbindung (**Christian**) 
 * Kontostand einrichten & erste Methoden für den Transfer (**Alen**) 
-* Ereigniskarten (**Vivi**)  
+* Ereigniskarten & Gemeinschaftskarten (**Vivi**)  
