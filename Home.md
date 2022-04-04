@@ -10,12 +10,13 @@ Welcome to our software engineering project - **Monopoly App**.
 
 ## User Stories
 Als User möchte ich ...
-* die App starten können (ohne Absturz)
-* gewinnen können
-* Würfel können
-* Karten ziehen können
-* Schummeln & aufdecken können
-* mir eine Figur aussuchen können
-* den Kontostand von allen sehen können
-* Häuser kaufen können
-* mich mit den anderen verbinden können
+* die App starten können (ohne Absturz) [2 Story Points]
+* gewinnen können [4 Story Points]
+* Rundenanzahl eingeben können [ Story Points]
+* Würfel können [ Story Points]
+* Karten ziehen können [ Story Points]
+* Schummeln & aufdecken können [ Story Points]
+* mir eine Figur aussuchen können [ Story Points]
+* den Kontostand von allen sehen können [ Story Points]
+* Häuser kaufen können [ Story Points]
+* mich mit den anderen verbinden können [ Story Points]
