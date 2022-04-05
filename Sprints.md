@@ -3,7 +3,7 @@
 * App startet und stürtzt nicht ab! 
 * Spielfeld Array + Skizze davon (**Vivi**) 
 * Startscreen (**Christian**)
-* Screen für Host & Player (**Andy**) 
+* Screen für Host & Player (**Christian**) 
 * Grafisches Spielfeld, Spielsteine, Zuglogik beginnen, Würfeln (**Andy**) 
 * Sensoren ansteuern, Daten verarbeiten, Menü Meldefunktion, Strafen/Belohnung durchführen, Server senden, SChummler Nachricht schicken, etc. (**Marko**) 
 * Client Klasse anlegen > Spieler Verbindung; Spiel beitreten & einladen (**Christian**) 
