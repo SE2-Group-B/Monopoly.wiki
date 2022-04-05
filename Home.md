@@ -20,3 +20,5 @@ Als User möchte ich ...
 * den Kontostand von allen sehen können [3 Story Points]
 * Häuser kaufen können [7 Story Points]
 * mich mit den anderen verbinden können [9 Story Points]
+
+## Wie funktioniert der Server? 
