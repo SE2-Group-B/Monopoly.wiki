@@ -2,9 +2,10 @@
 
 * App startet und stürtzt nicht ab! 
 * Spielfeld Array + Skizze davon (**Vivi**) 
-* Startscreen (**Andy**)
+* Startscreen (**Christian**)
 * Screen für Host & Player (**Andy**) 
-* Sensoren ansteuern (**Marko**) 
-* Client Klasse anlegen > Spieler Verbindung (**Christian**) 
+* Grafisches Spielfeld, Spielsteine, Zuglogik beginnen (**Andy**) 
+* Sensoren ansteuern, Daten verarbeiten, Menü Meldefunktion, Strafen/Belohnung durchführen, Server senden, SChummler Nachricht schicken, etc. (**Marko**) 
+* Client Klasse anlegen > Spieler Verbindung; Spiel beitreten & einladen (**Christian**) 
 * Kontostand einrichten & erste Methoden für den Transfer (**Alen**) 
-* Ereigniskarten & Gemeinschaftskarten (**Vivi**)  
+* Ereigniskarten & Gemeinschaftskarten & Design Karte (**Vivi**)  
