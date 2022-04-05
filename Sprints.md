@@ -4,7 +4,7 @@
 * Spielfeld Array + Skizze davon (**Vivi**) 
 * Startscreen (**Christian**)
 * Screen für Host & Player (**Andy**) 
-* Grafisches Spielfeld, Spielsteine, Zuglogik beginnen (**Andy**) 
+* Grafisches Spielfeld, Spielsteine, Zuglogik beginnen, Würfeln (**Andy**) 
 * Sensoren ansteuern, Daten verarbeiten, Menü Meldefunktion, Strafen/Belohnung durchführen, Server senden, SChummler Nachricht schicken, etc. (**Marko**) 
 * Client Klasse anlegen > Spieler Verbindung; Spiel beitreten & einladen (**Christian**) 
 * Kontostand einrichten & erste Methoden für den Transfer (**Alen**) 
