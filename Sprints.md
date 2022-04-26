@@ -9,3 +9,7 @@
 * Client Klasse anlegen > Spieler Verbindung; Spiel beitreten & einladen (**Christian**) 
 * Kontostand einrichten & erste Methoden für den Transfer (**Alen**) 
 * Ereigniskarten & Gemeinschaftskarten & Design Karte (**Vivi**)  
+
+## Ziele für unseren zweiten Sprint: 
+* Rundensystem, JUnit aufsetzten,  Spiellogik (**Vivi**)
+* 
