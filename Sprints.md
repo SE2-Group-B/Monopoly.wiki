@@ -17,7 +17,7 @@
 ## Ziele für unseren dritten Sprint: 
 * Schummelfunktion Pasch würfeln, Spieler anzeigen (Vivi) 
 * 3D Effekt: Spielfeld 45Grad winkel, Spielfeld verschönern, Rundensystem, Spielablauf: Würfeln, Spielfigur auswählen; Feld mit Logik verbinden (Andy) 
-* Kaufen Button, andere Buttons, im Hauptscreen implementieren (Alen) 
+* Kaufen Button, andere Buttons, im Hauptscreen implementieren, Geld von allen Spielern am Hauptscreen anzeigen (Alen) 
 * Server zum Laufen bringen, Mainfest Internet permission, Moddle Folie Wrapper für kyronet (Chris)
 * Schummelfunktion gyrosensor (Marko)
 
