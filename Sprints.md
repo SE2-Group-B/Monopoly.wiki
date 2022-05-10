@@ -21,3 +21,22 @@
 * Server zum Laufen bringen, Mainfest Internet permission, Moddle Folie Wrapper für kyronet (Chris)
 * Schummelfunktion gyrosensor (Marko)
 
+## Ziele für unseren vierten Sprint: 
+* Spielablauf, Rundensystem Bewegung, jeder Nacheinander dran, Ordnung bringen (Vivi) 
+* Create Gamfield zu lange Methoden ausgliedern: Left Side etc;  (Andy) 
+* Kaufen Button, andere Buttons, im Hauptscreen implementieren, Geld von allen Spielern am Hauptscreen anzeigen, Testen, (Alen) 
+* Server zum Laufen bringen, Mainfest Internet permission, Moddle Folie Wrapper für kyronet (Chris)
+*  (Marko)
+
+
+isCorrectPosition & testPosition in super Klasse, weil sie oft verwenden werden. 
+Grundstücke & Karten in Methode & dann in 
+ENGLISCHE NAMEN REFACTOREN
+TEst nicht auf null testen 
+Konstruktor testen -> rot im Konstruktor initialisieren. 
+
+
+Frage für nächste Woche: 
+1) was hat gut funktioniert? 
+was besser machen? 
+und was konkret im nächsten Sprint besser machen?
