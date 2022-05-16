@@ -30,8 +30,8 @@
 * Server zum Laufen bringen, Mainfest Internet permission, Moddle Folie Wrapper für kyronet (Chris)
 *  (Marko)
 
-
-isCorrectPosition & testPosition in super Klasse, weil sie oft verwenden werden. 
+Hinweise vom Prof bezüglich unserem Code: 
+isCorrectPosition & testPosition in super Klasse, weil sie oft verwenden werden. (Erledigt von Chris) 
 Grundstücke & Karten in Methode & dann in 
 ENGLISCHE NAMEN REFACTOREN
 TEst nicht auf null testen 
