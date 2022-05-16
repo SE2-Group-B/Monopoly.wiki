@@ -32,10 +32,9 @@
 
 Hinweise vom Prof bezüglich unserem Code: 
 isCorrectPosition & testPosition in super Klasse, weil sie oft verwenden werden. (Erledigt von Chris) 
-Grundstücke & Karten in Methode & dann in 
-ENGLISCHE NAMEN REFACTOREN
-TEst nicht auf null testen 
-Konstruktor testen -> rot im Konstruktor initialisieren. 
+Grundstücke & Karten in Methode (Erledigt Vivienne) 
+ENGLISCHE NAMEN REFACTOREN (Wird erst erledigt, wenn alle ihre Änderungen gemerged haben) 
+Konstruktor testen -> rot im Konstruktor initialisieren. (Erledigt von Vivienne) 
 
 
 
