@@ -10,6 +10,8 @@
 * Kontostand einrichten & erste Methoden für den Transfer (**Alen**) 
 * Ereigniskarten & Gemeinschaftskarten & Design Karte (**Vivi**)  
 
+
+
 ## Ziele für unseren zweiten Sprint: 
 * Rundensystem, JUnit aufsetzten,  Spiellogik (**Vivi**)
 * 
@@ -36,6 +38,8 @@ TEst nicht auf null testen
 Konstruktor testen -> rot im Konstruktor initialisieren. 
 
 
+
+
 ## Sprint Retrospektive am 17.05.2022
 
 
@@ -45,10 +49,12 @@ Konstruktor testen -> rot im Konstruktor initialisieren.
 * Die Kommunikation im Team hat super funktioniert, wenn Probleme aufgetreten sind. 
 * Schummelfunktion war leichter wie gedacht. 
 
+
 2) Wo gab es Probleme? 
 * Beim der Serververbindung gab es Probleme mit Kryonet 
 * LibGdx 
 * Sonarcloud (trotz Tutorium) 
+
 
 3) Wie planen wir es in Zunkunft besser zu machen? 
 * Kroynet Problem: Tutor wurde bereits kontaktiert 
