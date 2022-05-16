@@ -53,20 +53,20 @@ Konstruktor testen -> rot im Konstruktor initialisieren.
 
 
 
-1) Was hat bisher gut funktioniert? 
+### 1) Was hat bisher gut funktioniert? 
 * Jeder hat was gemacht und den jeweiligen Teil zumidest fast oder ganz fertig gemacht.
 * Jeder hat sich Mühe gegeben. ?
 * Die Kommunikation im Team hat super funktioniert, wenn Probleme aufgetreten sind. 
 * Schummelfunktion war leichter wie gedacht. 
 
 
-2) Wo gab es Probleme? 
+### 2) Wo gab es Probleme? 
 * Beim der Serververbindung gab es Probleme mit Kryonet 
 * LibGdx 
 * Sonarcloud (trotz Tutorium) 
 
 
-3) Wie planen wir es in Zunkunft besser zu machen?
+### 3) Wie planen wir es in Zunkunft besser zu machen?
 * Kroynet Problem: Tutor wurde bereits kontaktiert 
 * Rückblickend hätten wir uns gegen LibGdx entscheiden sollen, da sich keiner damit auskennt. 
 * Beim nächsten Projekt würden wir noch mehr Zeit in die Planung investieren.
