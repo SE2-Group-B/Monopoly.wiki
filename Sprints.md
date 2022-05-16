@@ -55,7 +55,7 @@ Konstruktor testen -> rot im Konstruktor initialisieren.
 
 ### 1) Was hat bisher gut funktioniert? 
 * Jeder hat was gemacht und den jeweiligen Teil zumidest fast oder ganz fertig gemacht.
-* Jeder hat sich Mühe gegeben. ?
+* Jeder hat sich Mühe gegeben. 
 * Die Kommunikation im Team hat super funktioniert, wenn Probleme aufgetreten sind. 
 * Schummelfunktion war leichter wie gedacht. 
 
