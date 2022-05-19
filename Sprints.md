@@ -74,6 +74,6 @@ Konstruktor testen -> rot im Konstruktor initialisieren. (Erledigt von Vivienne)
 ## Ziele für unseren fünften Sprint: Ende am 24.05.2022
 * Move methode -> Prüfe ob Haus belegt usw. (Vivi) 
 *  (Andy) 
-* Winning Condition, Miete, ... (Alen) 
+* Winning Condition inkl. Endscreen u. Anzeige des Siegers, Miete, ... (Alen) 
 * Funktionierenden Server (Chris)
 * States,  (Marko)
