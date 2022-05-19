@@ -70,3 +70,10 @@ Konstruktor testen -> rot im Konstruktor initialisieren. (Erledigt von Vivienne)
 * Rückblickend hätten wir uns gegen LibGdx entscheiden sollen, da sich keiner damit auskennt. 
 * Beim nächsten Projekt würden wir noch mehr Zeit in die Planung investieren.
 
+
+## Ziele für unseren fünften Sprint: Ende am 24.05.2022
+* Move methode -> Prüfe ob Haus belegt usw. (Vivi) 
+*  (Andy) 
+* Winning Condition, Miete, ... (Alen) 
+* Funktionierenden Server (Chris)
+* States,  (Marko)
