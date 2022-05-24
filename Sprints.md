@@ -87,3 +87,4 @@ Konstruktor testen -> rot im Konstruktor initialisieren. (Erledigt von Vivienne)
 
 
 Kanban anpassen 
+Sonarcloud alle Branches analysieren lassen: 
