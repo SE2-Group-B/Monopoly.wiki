@@ -72,18 +72,18 @@ Konstruktor testen -> rot im Konstruktor initialisieren. (Erledigt von Vivienne)
 
 
 ## Ziele für unseren fünften Sprint: Ende am 24.05.2022
-* Refactoring (Vivi) 
+* Refactoring, (Vivi) 
 *  (Andy) 
 * Winning Condition inkl. Endscreen u. Anzeige des Siegers, Miete, Kontostände nach jedem Move ändern (Alen) 
 * Funktionierenden Server (Chris)
 * States, Move methode -> Prüfe ob Haus belegt usw. (Marko)
 
 ## Ziele für unseren sechsten Sprint: Ende am 31.05.2022
-* Gezogene Karten am Spielfeld anzeigen, karten testen (Vivi) 
+* Gezogene Karten am Spielfeld anzeigen, karten testen, Coverage verbessern, meine Bugs bearbeiten (Vivi) 
 * Refactoring, Spielablauf (Andy) 
 * Winning Condition inkl. Endscreen u. Anzeige des Siegers fertig machen, Mieten, Testen (Alen) 
 * anmelden der Spieler, (Chris)
 * Spieler abwechselnd dran & können sich bewegen, checkProperty ergänzen Ereigniskarten usw.  (Marko)
 
 
-
+Kanban anpassen 
