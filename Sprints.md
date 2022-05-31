@@ -85,6 +85,9 @@ Konstruktor testen -> rot im Konstruktor initialisieren. (Erledigt von Vivienne)
 * anmelden der Spieler, (Chris)
 * Spieler abwechselnd dran & können sich bewegen, checkProperty ergänzen Ereigniskarten usw.  (Marko)
 
-
-Kanban anpassen 
-Sonarcloud alle Branches analysieren lassen: 
+## Ziele für unseren siebte Woche: Ende am 07.06.2022
+* Gezogene Karten am Spielfeld anzeigen, karten testen, Coverage verbessern, meine Bugs bearbeiten (Vivi) 
+* Button der Spielzug beendet, mehrere Spieler am Selben Feld visuell trennen, eventuell Design (Andy) 
+* Weiter Testen, Image Buttons, Blender Haus, Refactoring, Rundencounter am Sreen anzeigen (Alen) 
+* Testen, Clients in den anderen Klassen verwenden (Chris)
+* Server einbinden (Marko)
