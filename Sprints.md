@@ -91,3 +91,5 @@ Konstruktor testen -> rot im Konstruktor initialisieren. (Erledigt von Vivienne)
 * Weiter Testen, Image Buttons, Blender Haus, Refactoring, Rundencounter am Sreen anzeigen (Alen) 
 * Testen, Clients in den anderen Klassen verwenden (Chris)
 * Server einbinden (Marko)
+
+Zu  viele offene Branches! -> Schließen 
