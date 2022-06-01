@@ -13,17 +13,13 @@
 
 
 ## Ziele für unseren zweiten Sprint: 
-* Rundensystem, JUnit aufsetzten,  Spiellogik (**Vivi**)
-* 
-
-## Ziele für unseren dritten Sprint: 
 * Schummelfunktion Pasch würfeln, Spieler anzeigen (Vivi) 
 * 3D Effekt: Spielfeld 45Grad winkel, Spielfeld verschönern, Rundensystem, Spielablauf: Würfeln, Spielfigur auswählen; Feld mit Logik verbinden (Andy) 
 * Kaufen Button, andere Buttons, im Hauptscreen implementieren, Geld von allen Spielern am Hauptscreen anzeigen (Alen) 
 * Server zum Laufen bringen, Mainfest Internet permission, Moddle Folie Wrapper für kyronet (Chris)
 * Schummelfunktion gyrosensor (Marko)
 
-## Ziele für unseren vierten Sprint: 
+
 * Spielablauf, Rundensystem Bewegung, jeder Nacheinander dran, Ordnung bringen (Vivi) 
 * Create Gamfield zu lange Methoden ausgliedern: Left Side etc;  (Andy) 
 * Kaufen Button, andere Buttons, im Hauptscreen implementieren, Geld von allen Spielern am Hauptscreen anzeigen, Testen, (Alen) 
@@ -35,7 +31,6 @@ isCorrectPosition & testPosition in super Klasse, weil sie oft verwenden werden.
 Grundstücke & Karten in Methode (Erledigt Vivienne) 
 ENGLISCHE NAMEN REFACTOREN (Wird erst erledigt, wenn alle ihre Änderungen gemerged haben) 
 Konstruktor testen -> rot im Konstruktor initialisieren. (Erledigt von Vivienne) 
-
 
 
 
@@ -71,21 +66,21 @@ Konstruktor testen -> rot im Konstruktor initialisieren. (Erledigt von Vivienne)
 * Beim nächsten Projekt würden wir noch mehr Zeit in die Planung investieren.
 
 
-## Ziele für unseren fünften Sprint: Ende am 24.05.2022
+## Ziele für unseren dritten Sprint - Woche 1: Ende am 24.05.2022
 * Refactoring, (Vivi) 
 *  (Andy) 
 * Winning Condition inkl. Endscreen u. Anzeige des Siegers, Miete, Kontostände nach jedem Move ändern (Alen) 
 * Funktionierenden Server (Chris)
 * States, Move methode -> Prüfe ob Haus belegt usw. (Marko)
 
-## Ziele für unseren sechsten Sprint: Ende am 31.05.2022
+## Ziele für unseren  dritten Sprint - Woche 2: Ende am 31.05.2022
 * Gezogene Karten am Spielfeld anzeigen, karten testen, Coverage verbessern, meine Bugs bearbeiten (Vivi) 
 * Refactoring, Spielablauf (Andy) 
 * Winning Condition inkl. Endscreen u. Anzeige des Siegers fertig machen, Mieten, Testen, Gefängnis Feature (Alen) 
 * anmelden der Spieler, (Chris)
 * Spieler abwechselnd dran & können sich bewegen, checkProperty ergänzen Ereigniskarten usw.  (Marko)
 
-## Ziele für unseren siebte Woche: Ende am 07.06.2022
+## Ziele für unseren  dritten Sprint - Woche 3: Ende am 07.06.2022
 * Gezogene Karten am Spielfeld anzeigen, karten testen, Coverage verbessern, meine Bugs bearbeiten (Vivi) 
 * Button der Spielzug beendet, mehrere Spieler am Selben Feld visuell trennen, eventuell Design (Andy) 
 * Weiter Testen, Image Buttons, Blender Haus, Refactoring, Rundencounter am Sreen anzeigen (Alen) 
@@ -93,3 +88,11 @@ Konstruktor testen -> rot im Konstruktor initialisieren. (Erledigt von Vivienne)
 * Server einbinden (Marko)
 
 Zu  viele offene Branches! -> Schließen 
+
+
+## Ziele für unseren  dritten Sprint - Woche 4: Ende am 14.06.2022
+*
+*
+*
+*
+*
