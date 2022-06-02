@@ -22,3 +22,9 @@ Als User möchte ich ...
 * mich mit den anderen verbinden können [9 Story Points]
 
 ## Wie funktioniert der Server? 
+Bei Spiel Hosten startet der User einen Server im lokalen Netzwerk, ein Code erscheint am Bildschirm, welchen andere Mitspieler eingeben müssen.
+Bei Spiel Beitreten tritt der User dem Host im lokalen Netzwerk durch Eingabe des Codes bei.
+Sind genügend Spieler dem Netzwerk beigetreten, kann der Host das Spiel starten. 
+Der Server schickt eine Nachricht an alle Teilnehmer, damit das Spiel auf allen Geräten ladet. 
+Der Server startet das Spiel und wartet auf die Nachrichten der Spieler und arbeitet diese ab. 
+Der Server beendet das Spiel nachdem die Win Condition erfüllt wurde. 
