@@ -91,8 +91,8 @@ Zu  viele offene Branches! -> Schließen
 
 
 ## Ziele für unseren  dritten Sprint - Woche 4: Ende am 14.06.2022
-*
-*
-*
-*
-*
+* Server einbinden (Vivi)
+* Server einbinden, testen (Andy)
+* Server einbinden, testen, refactoren, Mini Spiel (Alen)
+* Server einbinden, testen (Chris)
+* Server einbinden, testen, Move Methode grafisch anpassen (Marko)
