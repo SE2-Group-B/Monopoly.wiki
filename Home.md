@@ -28,3 +28,7 @@ Als User möchte ich ...
 * Der Server schickt eine Nachricht an alle Teilnehmer, damit das Spiel auf allen Geräten ladet. 
 * Der Server startet das Spiel und wartet auf die Nachrichten der Spieler und arbeitet diese ab. 
 * Der Server beendet das Spiel nachdem die Win Condition erfüllt wurde. 
+
+## Wiki
+Ablauf des Games:
+Beim starten muss ein Spieler als Host fungieren und die anderen anderen Spieler in das Spiele lassen. Nach dem erfolgreichen zugreifen auf das Spiel startet das Spiel wo alle Spieler auf das Feld platziert werden anhand dessen Zugriff auf den Server(Host = Spieler 1, Erster Join = Spieler 2, ...). Von dort an beginnt dann der Spieler 1 mit dem Knopf Roll Dice welcher ihn dann auf die Position der zwei Würfel bewegt, am Feld angekommen kann der Spieler dann entscheiden ob das Gebäude gekauft werden soll(falls möglich) oder es kann ein Schummelversuch unternommen werden bei welchem man nochmal würfeln kann. Falls der Schummelversuch aufgedeckt wird kann dieser reported werden, wenn dieser Report richtig ist dann bekommt der Spieler der reported hat ein Belohnungsgeld falls dieser falsch ist dann passiert das Gegenteil und es wird ihm abgezogen. Wenn ein Spieler sich dazu entscheidet ein Objekt zu kaufen dann wird auf diesem Gebäude ein Haus platziert welches die Miete auf dem Gebäude erhöht. Bei 2 Häusern wird als 3. Upgrade ein Hotel welches die Miete nochmal gut erhöht. Ein Spieler kann auch auf fremden Felder stehen, bei diesen Feldern muss dann an den Spieler die Miete gezahlt werden welcher das Gebäude gekauft hat.
